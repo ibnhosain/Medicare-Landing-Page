@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Medicare-Smart Health Solutions</title>
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <!-- Tailwind CSS cnd -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Row CSS linking -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="bg-[#f8fbff]">
+
+    <!-- ===================== 
+     TOP BAR
+      ===================== -->
+    <div class="top-bar text-white text-sm py-2 px-8 flex justify-between items-center flex-wrap gap-3">
+
+        <!-- Contact Info-Left -->
+        <div class="flex flex-wrap gap-6 items-center">
+            <span class="flex items-center gap-2">
+                <img src="./img/phone_icon.png" class="h-4 w-4" alt="phone">
+                +1 (123) 456-7890
+            </span>
+            <span class="flex items-center gap-2">
+                <img src="./img/sms_box.png" class="h-4 w-4" alt="email">
+                hello@medicare.com
+            </span>
+        </div>
+
+        <!-- Social Icons-Right -->
+        <div class="flex items-center gap-4">
+            <span>Follow Us:</span>
+            <img src="./img/facebook_icon.png" class="h-4 w-4 cursor-pointer" alt="facebook">
+            <img src="./img/twitter_icon.png" class="h-4 w-4 cursor-pointer" alt="twitter">
+            <img src="./img/linkedin_icon.png" class="h-4 w-4 cursor-pointer" alt="linkedin">
+            <img src="./img/instagram_icon.png" class="h-4 w-4 cursor-pointer" alt="instagram">
+            <img src="./img/language_icon.png" class="h-4 w-4 cursor-pointer" alt="language">
+        </div>
+
+    </div>
+
+    <!-- =====================
+      NAVBAR 
+      ===================== -->
+    <nav class="bg-white px-6 md:px-10 py-4 shadow-sm">
+
+        <div class="nav-inner flex justify-between items-center">
+
+            <!-- Logo -->
+            <h1>
+                <img src="./img/logo.png" alt="Medicare Logo" class="h-10">
+            </h1>
+
+            <!-- Navigation Links for Desktop -->
+            <ul class="hidden md:flex gap-8 font-medium">
+                <li class="flex items-center gap-1 cursor-pointer hover:text-blue-600 transition">
+                    Home <i class="fa-solid fa-chevron-down text-xs"></i>
+                </li>
+                <li class="flex items-center gap-1 cursor-pointer hover:text-blue-600 transition">
+                    Shop <i class="fa-solid fa-chevron-down text-xs"></i>
+                </li>
+                <li class="flex items-center gap-1 cursor-pointer hover:text-blue-600 transition">
+                    Pages <i class="fa-solid fa-chevron-down text-xs"></i>
+                </li>
+                <li class="flex items-center gap-1 cursor-pointer hover:text-blue-600 transition">
+                    Blog <i class="fa-solid fa-chevron-down text-xs"></i>
+                </li>
+                <li class="cursor-pointer hover:text-blue-600 transition">Contact</li>
+            </ul>
+
+
+
+            <div class="flex items-center gap-4">
+                <button class="hidden sm:block bg-blue-600 text-white px-5 py-2.5 rounded-full text-sm">
+                    Appointment →
+                </button>
+
+                <button class="md:hidden hamburger-btn text-gray-700 text-2xl" onclick="toggleMenu()">
+                    <i class="fa-solid fa-bars" id="hamburger-icon"></i>
+                </button>
+            </div>
+
+        </div>
+
+        <!-- Mobile Menu  -->
+        <div class="mobile-menu hidden md:hidden mt-4 pb-4" id="mobile-menu">
+            <ul class="flex flex-col gap-4 font-medium border-t pt-4">
+                <li class="flex items-center gap-1 cursor-pointer hover:text-blue-600 transition">
+                    Home <i class="fa-solid fa-chevron-down text-xs"></i>
+                </li>
+                <li class="flex items-center gap-1 cursor-pointer hover:text-blue-600 transition">
+                    Shop <i class="fa-solid fa-chevron-down text-xs"></i>
+                </li>
+                <li class="flex items-center gap-1 cursor-pointer hover:text-blue-600 transition">
+                    Pages <i class="fa-solid fa-chevron-down text-xs"></i>
+                </li>
+                <li class="flex items-center gap-1 cursor-pointer hover:text-blue-600 transition">
+                    Blog <i class="fa-solid fa-chevron-down text-xs"></i>
+                </li>
+                <li class="cursor-pointer hover:text-blue-600 transition">Contact</li>
+                <li class="sm:hidden">
+                    <button class="bg-blue-600 text-white px-5 py-2.5 rounded-full text-sm w-full">
+                        Appointment →
+                    </button>
+                </li>
+            </ul>
+        </div>
+
+    </nav>
+
+    <!-- =====================
+      HERO SECTION 
+      ===================== -->
+    <section class="hero grid md:grid-cols-2 items-center px-6 md:px-10 py-12 md:py-20 gap-10">
+
+        <div class="text-center md:text-left">
+
+            <span class="health-badge px-4 py-1 rounded-full text-sm text-white">
+                Health comes first
+            </span>
+
+            <h1 class="text-4xl sm:text-5xl md:text-6xl font-bold mt-5 leading-tight">
+                Smart Health
+                <span class="heading-sign">
+                    <img src="./img/heading_sing.png" alt="decorative">
+                </span>
+                <span class="text-blue-600">Solutions</span>
+            </h1>
+
+            <p class="text-gray-500 mt-6 text-sm sm:text-base">
+                Book virtual consultations with top specialists in minutes.
+            </p>
+
+            <div class="mt-8 flex flex-wrap justify-center md:justify-start gap-4">
+                <button class="btn1 bg-blue-600 text-white px-6 py-3 rounded-full text-sm">
+                    <i class="fa-regular fa-user mr-2"></i>Find a Doctor
+                </button>
+                <button class="btn2 bg-white px-6 py-3 rounded-full shadow text-sm">
+                    <span class="flex gap-2 items-center">
+                        <img src="./img/call_icon.png" alt="call" class="h-4 w-4">
+                        Emergency Help
+                    </span>
+                </button>
+            </div>
+
+        </div>
+
+        <div class="flex justify-center">
+            <img src="./img/women_right.png" class="w-full max-w-[420px] md:max-w-[500px]" alt="Doctor">
+        </div>
+
+    </section>
+
+    <!-- =====================
+      ABOUT SECTION
+       ===================== -->
+    <section
+        class="about max-w-7xl mx-auto px-6 md:px-10 py-12 md:py-20 grid md:grid-cols-2 gap-12 md:gap-16 items-center">
+
+        <!-- Image Grid-Left -->
+        <div class="relative grid grid-cols-12 gap-3 md:gap-4">
+
+            <div class="col-span-7 relative">
+                <img src="./img/img_left.png" alt="Doctors" class="w-full rounded-xl">
+                <div
+                    class="experience-badge absolute bottom-4 left-4 bg-teal-600 text-white p-3 md:p-4 rounded-xl flex items-center gap-2 shadow-lg max-w-[170px] md:max-w-[200px]">
+                    <div class="bg-white/20 p-1.5 rounded-full flex items-center justify-center flex-shrink-0">
+                        <i class="fa-solid fa-check text-white text-xs"></i>
+                    </div>
+                    <p class="text-xs font-semibold leading-tight">With 15+ years of experience</p>
+                </div>
+            </div>
+
+            <div class="col-span-5 flex flex-col gap-3 md:gap-4 justify-between">
+
+                <!-- Success Card -->
+                <div
+                    class="bg-teal-700 text-white p-4 md:p-6 rounded-2xl text-center flex flex-col justify-center items-center min-h-[120px] md:min-h-[140px]">
+                    <h3 class="text-3xl md:text-4xl font-bold">85%</h3>
+                    <p class="text-xs text-teal-100 mt-1">Successfully Diagnosis</p>
+                </div>
+
+                <!-- Surgery Images -->
+                <div>
+                    <img src="./img/img_left_02.png" class="rounded-2xl w-full object-cover" alt="Surgery">
+                </div>
+
+            </div>
+        </div>
+
+        <div class="text-center md:text-left">
+            <span class="text-blue-600 font-semibold text-sm block mb-3">Compassionate Care, Advanced Technology</span>
+            <h2 class="text-3xl md:text-4xl font-bold text-gray-900 leading-tight mb-5">
+                Trusted Healthcare for <br class="hidden md:block"> Your Family
+            </h2>
+            <p class="text-gray-500 text-sm leading-relaxed mb-8">
+                Since 2005, we've provided world-class medical services with a patient-first approach. Our
+                board-certified doctors and cutting-edge facilities ensure the best outcomes.
+            </p>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-y-4 gap-x-6 mb-8 text-left">
+                <div class="flex items-center gap-2 text-sm font-medium text-gray-800">
+                    <i class="fa-solid fa-check text-teal-600 text-xs bg-teal-50 p-1.5 rounded-full"></i>
+                    24/7 Emergency Care
+                </div>
+                <div class="flex items-center gap-2 text-sm font-medium text-gray-800">
+                    <i class="fa-solid fa-check text-teal-600 text-xs bg-teal-50 p-1.5 rounded-full"></i>
+                    JCI-Accredited Facility
+                </div>
+                <div class="flex items-center gap-2 text-sm font-medium text-gray-800">
+                    <i class="fa-solid fa-check text-teal-600 text-xs bg-teal-50 p-1.5 rounded-full"></i>
+                    50+ Specialist Doctors
+                </div>
+                <div class="flex items-center gap-2 text-sm font-medium text-gray-800">
+                    <i class="fa-solid fa-check text-teal-600 text-xs bg-teal-50 p-1.5 rounded-full"></i>
+                    Advanced Technology
+                </div>
+                <div class="flex items-center gap-2 text-sm font-medium text-gray-800">
+                    <i class="fa-solid fa-check text-teal-600 text-xs bg-teal-50 p-1.5 rounded-full"></i>
+                    98% Patient Satisfaction
+                </div>
+                <div class="flex items-center gap-2 text-sm font-medium text-gray-800">
+                    <i class="fa-solid fa-check text-teal-600 text-xs bg-teal-50 p-1.5 rounded-full"></i>
+                    Multilingual Staff
+                </div>
+                <div class="flex items-center gap-2 text-sm font-medium text-gray-800">
+                    <i class="fa-solid fa-check text-teal-600 text-xs bg-teal-50 p-1.5 rounded-full"></i>
+                    Free Consultations
+                </div>
+                <div class="flex items-center gap-2 text-sm font-medium text-gray-800">
+                    <i class="fa-solid fa-check text-teal-600 text-xs bg-teal-50 p-1.5 rounded-full"></i>
+                    Holistic Approach
+                </div>
+            </div>
+
+            <button
+                class="bg-blue-600 text-white px-6 py-3.5 rounded-full text-sm font-medium hover:bg-blue-700 transition flex items-center gap-2 mx-auto md:mx-0">
+                Meet Our Team →
+            </button>
+        </div>
+
+    </section>
+
+    <!-- =====================
+     Department SECTION 
+     ===================== -->
+    <section class="Department max-w-7xl mx-auto px-6 md:px-10 py-12 md:py-16">
+
+        <div class="mb-10 md:mb-12 text-center md:text-left">
+            <span class="text-blue-600 font-semibold text-sm block mb-2">Our Medical Departments</span>
+            <h2 class="text-3xl md:text-4xl font-bold text-gray-900 leading-tight">
+                Complete Wellness Solutions <br class="hidden sm:block"> For Every Stage of Life
+            </h2>
+        </div>
+
+        <!-- Department Cards Grid: 1 col → 2 col → 3 col -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6 md:gap-8">
+
+            <div class="dept-card bg-white p-6 md:p-8 rounded-2xl border border-gray-100 flex flex-col justify-between">
+                <div>
+                    <div
+                        class="icon-box w-14 h-14 bg-blue-50 text-blue-600 rounded-full flex items-center justify-center text-2xl mb-6">
+                        <img src="./img/neuro_icon.png" alt="">
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Neurology</h3>
+                    <p class="text-gray-500 text-sm leading-relaxed mb-6">
+                        Advanced stroke, Alzheimer, epilepsy, and nerve disorders with cutting-edge neuroimaging and
+                        minimally.
+                    </p>
+                </div>
+                <a href="#" class="text-blue-600 font-semibold text-sm read-more">Read More →</a>
+            </div>
+
+            <div class="dept-card dept-card--active bg-white p-6 md:p-8 rounded-2xl flex flex-col justify-between">
+                <div>
+                    <div
+                        class="icon-box w-14 h-14 bg-teal-50 text-teal-600 rounded-full flex items-center justify-center text-2xl mb-6">
+                        <img src="./img/neuro_icon_02.png" alt="">
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Neurology</h3>
+                    <p class="text-gray-500 text-sm leading-relaxed mb-6">
+                        Advanced stroke, Alzheimer, epilepsy, and nerve disorders with cutting-edge neuroimaging and
+                        minimally.
+                    </p>
+                </div>
+                <a href="#" class="text-teal-600 font-semibold text-sm read-more">Read More →</a>
+            </div>
+
+            <div class="dept-card bg-white p-6 md:p-8 rounded-2xl border border-gray-100 flex flex-col justify-between">
+                <div>
+                    <div
+                        class="icon-box w-14 h-14 bg-blue-50 text-blue-600 rounded-full flex items-center justify-center text-2xl mb-6">
+                        <img src="./img/Pediatrics_icon.png" alt="">
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Pediatrics</h3>
+                    <p class="text-gray-500 text-sm leading-relaxed mb-6">
+                        Specialized care for children from birth to adolescence, including vaccinations, growth.
+                    </p>
+                </div>
+                <a href="#" class="text-blue-600 font-semibold text-sm read-more">Read More →</a>
+            </div>
+
+            <div class="dept-card bg-white p-6 md:p-8 rounded-2xl border border-gray-100 flex flex-col justify-between">
+                <div>
+                    <div
+                        class="icon-box w-14 h-14 bg-blue-50 text-blue-600 rounded-full flex items-center justify-center text-2xl mb-6">
+                        <img src="./img/Dermatology_icon.png" alt="">
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Dermatology</h3>
+                    <p class="text-gray-500 text-sm leading-relaxed mb-6">
+                        Medical and cosmetic skin treatments for acne, psoriasis, skin cancer screening, and anti-aging
+                        therapies.
+                    </p>
+                </div>
+                <a href="#" class="text-blue-600 font-semibold text-sm read-more">Read More →</a>
+            </div>
+
+            <div class="dept-card bg-white p-6 md:p-8 rounded-2xl border border-gray-100 flex flex-col justify-between">
+                <div>
+                    <div
+                        class="icon-box w-14 h-14 bg-blue-50 text-blue-600 rounded-full flex items-center justify-center text-2xl mb-6">
+                        <img src="./img/Maternity_icon.png" alt="">
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Maternity</h3>
+                    <p class="text-gray-500 text-sm leading-relaxed mb-6">
+                        Complete prenatal classes, delivery suites, and postnatal support for mothers and babies.
+                    </p>
+                </div>
+                <a href="#" class="text-blue-600 font-semibold text-sm read-more">Read More →</a>
+            </div>
+
+            <div class="dept-card bg-white p-6 md:p-8 rounded-2xl border border-gray-100 flex flex-col justify-between">
+                <div>
+                    <div
+                        class="icon-box w-14 h-14 bg-blue-50 text-blue-600 rounded-full flex items-center justify-center text-2xl mb-6">
+                        <img src="./img/Oncology_icon.png" alt="">
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Oncology</h3>
+                    <p class="text-gray-500 text-sm leading-relaxed mb-6">
+                        Personalized chemotherapy, radiation therapy, and immunotherapy plans with 24/7 patient support.
+                    </p>
+                </div>
+                <a href="#" class="text-blue-600 font-semibold text-sm read-more">Read More →</a>
+            </div>
+
+        </div>
+    </section>
+    <script src="./script.js"></script>
+</body>
+
+</html>
